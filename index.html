@@ -153,6 +153,12 @@
       display: block;
     }
 
+    #tab-projects {
+      max-height: 360px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
@@ -544,6 +550,39 @@
 
       <div class="project-card">
         <div class="project-title">
+          <span>Đo dao động con lắc</span>
+          <span class="project-badge">Hoàn thành</span>
+        </div>
+        <p class="project-desc">
+          Dự án đo và phân tích dao động con lắc, ghi nhận dữ liệu chu kỳ và biên độ theo thời gian thực.
+        </p>
+        <a class="project-link" href="https://github.com/Tran-Kien-Quoc/Conlacdon" target="_blank" rel="noopener noreferrer">Xem mã nguồn trên GitHub →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-title">
+          <span>Công cụ xử lý EXIF ảnh</span>
+          <span class="project-badge">Hoàn thành</span>
+        </div>
+        <p class="project-desc">
+          Ứng dụng đọc, kiểm tra và xử lý thông tin siêu dữ liệu (EXIF) của tệp hình ảnh.
+        </p>
+        <a class="project-link" href="https://github.com/Tran-Kien-Quoc/Exif" target="_blank" rel="noopener noreferrer">Xem mã nguồn trên GitHub →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-title">
+          <span>Máy bán hàng &amp; Quản lý tồn kho</span>
+          <span class="project-badge">Hoàn thành</span>
+        </div>
+        <p class="project-desc">
+          Hệ thống hỗ trợ bán hàng, tính tiền và theo dõi số lượng hàng hóa tồn kho.
+        </p>
+        <a class="project-link" href="https://github.com/Tran-Kien-Quoc/May_ban_hang_quan_li_ton_kho" target="_blank" rel="noopener noreferrer">Xem mã nguồn trên GitHub →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-title">
           <span>Trang cá nhân &amp; Trợ lý AI</span>
           <span class="project-badge">Live</span>
         </div>
@@ -639,7 +678,7 @@
 
     // 3. Chatbot AI (Kết nối Cloudflare Worker Proxy -> Gemini API)
     // Thay link bên dưới bằng link Cloudflare Worker của bạn sau khi deploy
-    const WORKER_URL = '';
+    const WORKER_URL = 'https://bao-chatai.jotd04.workers.dev';
 
     const chatHistory = [];
     const chatMessages = document.getElementById('chatMessages');
